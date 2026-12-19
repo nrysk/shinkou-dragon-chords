@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>好きな進行発表ドラゴンのコード譜</title>
+  <meta name="description" content="「好きな進行発表ドラゴン」のコード進行を見て、聴けるページ">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐉</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zilla+Slab:wght@500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>好きな進行発表ドラゴンのコード譜</h1>
+    <p>出典：<a href="https://www.youtube.com/watch?v=HmfzS6ojWmY" target="_blank" rel="noopener">空水さんの動画</a></p>
+  </header>
+
+  <div class="action-bar" role="toolbar" aria-label="操作">
+    <button type="button" id="play" class="play" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="icon-play" d="M7 4.5v15l12.5-7.5z"/>
+        <path class="icon-stop" d="M6 6h12v12H6z"/>
+      </svg>
+      <span id="play-label">再生</span>
+    </button>
+
+    <fieldset class="segmented">
+      <legend class="visually-hidden">表記</legend>
+      <label><input type="radio" name="notation" value="degree" checked><span>度数</span></label>
+      <label><input type="radio" name="notation" value="name"><span>コード</span></label>
+    </fieldset>
+
+    <div class="key">
+      <label for="key">キー</label>
+      <button type="button" id="key-down" aria-label="キーを半音下げる">−</button>
+      <select id="key" aria-label="キー"></select>
+      <button type="button" id="key-up" aria-label="キーを半音上げる">＋</button>
+    </div>
+
+    <div class="instrument">
+      <label for="instrument">音色</label>
+      <select id="instrument" aria-label="音色"></select>
+    </div>
+  </div>
+
+  <main id="score" class="score" aria-label="コード譜"></main>
+
+  <footer class="player">
+    <output id="now" class="now" aria-live="off"></output>
+    <div id="keyboard" class="keyboard" role="group" aria-label="鍵盤"></div>
+  </footer>
+</body>
+</html>

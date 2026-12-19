@@ -1,0 +1,259 @@
+{
+  "title": "【作曲】好きな進行発表ドラゴン【コード進行】",
+  "author": "空水",
+  "source": "https://www.youtube.com/watch?v=HmfzS6ojWmY",
+  "key": "D major",
+  "bpm": 192,
+  "secondsPerBeat": 0.3125,
+  "offsetSeconds": 1.25,
+  "totalBeats": 324.0,
+  "notes": [
+    "beats: 1 = BPM192の4分音符 = 0.3125秒。動画内の秒数 = offsetSeconds + startBeat * secondsPerBeat",
+    "degree: メジャースケール基準の度数。b=♭, #=♯, m7b5=m7(♭5), '/'の後はベース音の度数",
+    "name: 動画の吹き出しに出る進行名。表示がない段はnull。段の区切り(8拍)は拍に合わせて判断したもの",
+    "degreeは画面表記の読み取り。beatsは0.15秒間隔の観測を拍に丸めた値。keyとbpmは解析による推定"
+  ],
+  "sections": [
+    {"index": 0, "name": null, "startBeat": 0, "chords": [
+      {"degree": "I", "beats": 4, "startBeat": 0},
+      {"degree": "VIIm7b5", "beats": 2, "startBeat": 4},
+      {"degree": "III7", "beats": 2, "startBeat": 6}
+    ]},
+    {"index": 1, "name": null, "startBeat": 8, "chords": [
+      {"degree": "VIm7", "beats": 3, "startBeat": 8},
+      {"degree": "bVIm", "beats": 1, "startBeat": 11},
+      {"degree": "Vm7", "beats": 1.5, "startBeat": 12},
+      {"degree": "I7", "beats": 2.5, "startBeat": 13.5}
+    ]},
+    {"index": 2, "name": null, "startBeat": 16, "chords": [
+      {"degree": "IV", "beats": 2, "startBeat": 16},
+      {"degree": "V", "beats": 2, "startBeat": 18},
+      {"degree": "IIIm7", "beats": 2, "startBeat": 20},
+      {"degree": "VIm", "beats": 2, "startBeat": 22}
+    ]},
+    {"index": 3, "name": null, "startBeat": 24, "chords": [
+      {"degree": "IIm7", "beats": 1, "startBeat": 24},
+      {"degree": "I/III", "beats": 1, "startBeat": 25},
+      {"degree": "IV", "beats": 1, "startBeat": 26},
+      {"degree": "II7/#IV", "beats": 1, "startBeat": 27},
+      {"degree": "V7sus4", "beats": 1.5, "startBeat": 28},
+      {"degree": "V", "beats": 2.5, "startBeat": 29.5}
+    ]},
+    {"index": 4, "name": "王道進行", "startBeat": 32, "chords": [
+      {"degree": "IV", "beats": 2, "startBeat": 32},
+      {"degree": "V", "beats": 2, "startBeat": 34},
+      {"degree": "IIIm", "beats": 2, "startBeat": 36},
+      {"degree": "VIm", "beats": 2, "startBeat": 38}
+    ]},
+    {"index": 5, "name": "ツーファイブ", "startBeat": 40, "chords": [
+      {"degree": "IIm7", "beats": 2, "startBeat": 40},
+      {"degree": "V", "beats": 2, "startBeat": 42},
+      {"degree": "I", "beats": 2, "startBeat": 44},
+      {"degree": "I7", "beats": 2, "startBeat": 46}
+    ]},
+    {"index": 6, "name": "丸サ進行", "startBeat": 48, "chords": [
+      {"degree": "IVM7", "beats": 2, "startBeat": 48},
+      {"degree": "III7", "beats": 2, "startBeat": 50},
+      {"degree": "VIm7", "beats": 2, "startBeat": 52},
+      {"degree": "I7", "beats": 2, "startBeat": 54}
+    ]},
+    {"index": 7, "name": "全半半半で上がるやつ", "startBeat": 56, "chords": [
+      {"degree": "IIm7", "beats": 1, "startBeat": 56},
+      {"degree": "I/III", "beats": 1, "startBeat": 57},
+      {"degree": "IV", "beats": 1, "startBeat": 58},
+      {"degree": "II7/#IV", "beats": 1, "startBeat": 59},
+      {"degree": "V", "beats": 1, "startBeat": 60},
+      {"degree": "VIm", "beats": 1, "startBeat": 61},
+      {"degree": "bVII", "beats": 1, "startBeat": 62},
+      {"degree": "V/VII", "beats": 1, "startBeat": 63}
+    ]},
+    {"index": 8, "name": null, "startBeat": 64, "chords": [
+      {"degree": "I", "beats": 2, "startBeat": 64},
+      {"degree": "IIIm/VII", "beats": 2, "startBeat": 66},
+      {"degree": "IIIdim/bVII", "beats": 2, "startBeat": 68},
+      {"degree": "VI7", "beats": 2, "startBeat": 70}
+    ]},
+    {"index": 9, "name": null, "startBeat": 72, "chords": [
+      {"degree": "IIm7", "beats": 2, "startBeat": 72},
+      {"degree": "V", "beats": 2, "startBeat": 74},
+      {"degree": "Vm7", "beats": 2, "startBeat": 76},
+      {"degree": "I", "beats": 2, "startBeat": 78}
+    ]},
+    {"index": 10, "name": null, "startBeat": 80, "chords": [
+      {"degree": "IV", "beats": 8, "startBeat": 80}
+    ]},
+    {"index": 11, "name": null, "startBeat": 88, "chords": [
+      {"degree": "IVm", "beats": 8, "startBeat": 88}
+    ]},
+    {"index": 12, "name": null, "startBeat": 96, "chords": [
+      {"degree": "I", "beats": 4, "startBeat": 96},
+      {"degree": "II/I", "beats": 4, "startBeat": 100}
+    ]},
+    {"index": 13, "name": null, "startBeat": 104, "chords": [
+      {"degree": "IVm/I", "beats": 4, "startBeat": 104},
+      {"degree": "I", "beats": 2, "startBeat": 108},
+      {"degree": "V/VII", "beats": 2, "startBeat": 110}
+    ]},
+    {"index": 14, "name": null, "startBeat": 112, "chords": [
+      {"degree": "VIm", "beats": 4, "startBeat": 112},
+      {"degree": "II/#IV", "beats": 4, "startBeat": 116}
+    ]},
+    {"index": 15, "name": null, "startBeat": 120, "chords": [
+      {"degree": "IV", "beats": 4, "startBeat": 120},
+      {"degree": "V", "beats": 2, "startBeat": 124},
+      {"degree": "#Vdim", "beats": 2, "startBeat": 126}
+    ]},
+    {"index": 16, "name": "小室進行", "startBeat": 128, "chords": [
+      {"degree": "VIm", "beats": 2, "startBeat": 128},
+      {"degree": "IV", "beats": 2, "startBeat": 130},
+      {"degree": "V", "beats": 2, "startBeat": 132},
+      {"degree": "I", "beats": 1, "startBeat": 134},
+      {"degree": "V/VII", "beats": 1, "startBeat": 135}
+    ]},
+    {"index": 17, "name": "ポップパンク進行", "startBeat": 136, "chords": [
+      {"degree": "VIm", "beats": 2, "startBeat": 136},
+      {"degree": "IV", "beats": 2, "startBeat": 138},
+      {"degree": "I", "beats": 2, "startBeat": 140},
+      {"degree": "V", "beats": 2, "startBeat": 142}
+    ]},
+    {"index": 18, "name": "オンリーワン進行", "startBeat": 144, "chords": [
+      {"degree": "I/III", "beats": 2, "startBeat": 144},
+      {"degree": "IVM7", "beats": 2, "startBeat": 146},
+      {"degree": "V", "beats": 2, "startBeat": 148},
+      {"degree": "III7/#V", "beats": 2, "startBeat": 150}
+    ]},
+    {"index": 19, "name": "半音ずつ下がっていくやつ", "startBeat": 152, "chords": [
+      {"degree": "VIm", "beats": 2, "startBeat": 152},
+      {"degree": "#Vaug", "beats": 2, "startBeat": 154},
+      {"degree": "I/V", "beats": 2, "startBeat": 156},
+      {"degree": "II/#IV", "beats": 2, "startBeat": 158}
+    ]},
+    {"index": 20, "name": null, "startBeat": 160, "chords": [
+      {"degree": "IV", "beats": 2, "startBeat": 160},
+      {"degree": "V", "beats": 2, "startBeat": 162},
+      {"degree": "VIm", "beats": 1, "startBeat": 164},
+      {"degree": "V/VII", "beats": 1, "startBeat": 165},
+      {"degree": "I", "beats": 1, "startBeat": 166},
+      {"degree": "#Idim", "beats": 1, "startBeat": 167}
+    ]},
+    {"index": 21, "name": null, "startBeat": 168, "chords": [
+      {"degree": "IIm7", "beats": 2, "startBeat": 168},
+      {"degree": "V", "beats": 2, "startBeat": 170},
+      {"degree": "IIIm", "beats": 2, "startBeat": 172},
+      {"degree": "VIm", "beats": 2, "startBeat": 174}
+    ]},
+    {"index": 22, "name": null, "startBeat": 176, "chords": [
+      {"degree": "bVI", "beats": 4, "startBeat": 176},
+      {"degree": "bVII", "beats": 4, "startBeat": 180}
+    ]},
+    {"index": 23, "name": null, "startBeat": 184, "chords": [
+      {"degree": "Isus4", "beats": 4, "startBeat": 184},
+      {"degree": "I", "beats": 4, "startBeat": 188}
+    ]},
+    {"index": 24, "name": null, "startBeat": 192, "chords": [
+      {"degree": "I", "beats": 4, "startBeat": 192},
+      {"degree": "Iaug", "beats": 4, "startBeat": 196}
+    ]},
+    {"index": 25, "name": null, "startBeat": 200, "chords": [
+      {"degree": "VIm/I", "beats": 4, "startBeat": 200},
+      {"degree": "I7omit5", "beats": 4, "startBeat": 204}
+    ]},
+    {"index": 26, "name": null, "startBeat": 208, "chords": [
+      {"degree": "#IVm7b5", "beats": 2, "startBeat": 208},
+      {"degree": "IV6", "beats": 2, "startBeat": 210},
+      {"degree": "IIIm7", "beats": 2, "startBeat": 212},
+      {"degree": "VIm7", "beats": 2, "startBeat": 214}
+    ]},
+    {"index": 27, "name": null, "startBeat": 216, "chords": [
+      {"degree": "bVII", "beats": 2.5, "startBeat": 216},
+      {"degree": "VI", "beats": 0.5, "startBeat": 218.5},
+      {"degree": "bVI", "beats": 0.5, "startBeat": 219},
+      {"degree": "V", "beats": 2.5, "startBeat": 219.5},
+      {"degree": "Vaug", "beats": 2, "startBeat": 222}
+    ]},
+    {"index": 28, "name": "クリシェ", "startBeat": 224, "chords": [
+      {"degree": "I", "beats": 2, "startBeat": 224},
+      {"degree": "Iaug", "beats": 2, "startBeat": 226},
+      {"degree": "VIm/I", "beats": 2, "startBeat": 228},
+      {"degree": "I7omit5", "beats": 2, "startBeat": 230}
+    ]},
+    {"index": 29, "name": "456進行", "startBeat": 232, "chords": [
+      {"degree": "IV", "beats": 2, "startBeat": 232},
+      {"degree": "V", "beats": 2, "startBeat": 234},
+      {"degree": "VIm", "beats": 4, "startBeat": 236}
+    ]},
+    {"index": 30, "name": "ハロウィン進行", "startBeat": 240, "chords": [
+      {"degree": "VIm", "beats": 2, "startBeat": 240},
+      {"degree": "IV", "beats": 2, "startBeat": 242},
+      {"degree": "III7", "beats": 2, "startBeat": 244},
+      {"degree": "VIm", "beats": 2, "startBeat": 246}
+    ]},
+    {"index": 31, "name": "カノンが短調になったやつ", "startBeat": 248, "chords": [
+      {"degree": "VIm", "beats": 2, "startBeat": 248},
+      {"degree": "IIIm", "beats": 2, "startBeat": 250},
+      {"degree": "IV", "beats": 2, "startBeat": 252},
+      {"degree": "I", "beats": 2, "startBeat": 254}
+    ]},
+    {"index": 32, "name": null, "startBeat": 256, "chords": [
+      {"degree": "IIm7", "beats": 2, "startBeat": 256},
+      {"degree": "V", "beats": 2, "startBeat": 258},
+      {"degree": "VIm", "beats": 1, "startBeat": 260},
+      {"degree": "#Vaug", "beats": 1, "startBeat": 261},
+      {"degree": "I/V", "beats": 1, "startBeat": 262},
+      {"degree": "#IVm7b5", "beats": 1, "startBeat": 263}
+    ]},
+    {"index": 33, "name": null, "startBeat": 264, "chords": [
+      {"degree": "IV", "beats": 2, "startBeat": 264},
+      {"degree": "V", "beats": 2, "startBeat": 266},
+      {"degree": "IIIm7b5", "beats": 2, "startBeat": 268},
+      {"degree": "VI7", "beats": 2, "startBeat": 270}
+    ]},
+    {"index": 34, "name": null, "startBeat": 272, "chords": [
+      {"degree": "IIm7", "beats": 2, "startBeat": 272},
+      {"degree": "V", "beats": 2, "startBeat": 274},
+      {"degree": "I", "beats": 1, "startBeat": 276},
+      {"degree": "IIm7", "beats": 1, "startBeat": 277},
+      {"degree": "#IIdim7", "beats": 1, "startBeat": 278},
+      {"degree": "I/III", "beats": 1, "startBeat": 279}
+    ]},
+    {"index": 35, "name": null, "startBeat": 280, "chords": [
+      {"degree": "IV", "beats": 2, "startBeat": 280},
+      {"degree": "V", "beats": 2, "startBeat": 282},
+      {"degree": "IVm/I", "beats": 2, "startBeat": 284},
+      {"degree": "I", "beats": 2, "startBeat": 286}
+    ]},
+    {"index": 36, "name": null, "startBeat": 288, "chords": [
+      {"degree": "VIm", "beats": 2, "startBeat": 288},
+      {"degree": "V/VII", "beats": 2, "startBeat": 290},
+      {"degree": "I", "beats": 2, "startBeat": 292},
+      {"degree": "#Idim", "beats": 2, "startBeat": 294}
+    ]},
+    {"index": 37, "name": null, "startBeat": 296, "chords": [
+      {"degree": "IIm7", "beats": 2, "startBeat": 296},
+      {"degree": "V", "beats": 2, "startBeat": 298},
+      {"degree": "bVII", "beats": 2, "startBeat": 300},
+      {"degree": "VI7sus4", "beats": 1, "startBeat": 302},
+      {"degree": "VI7", "beats": 1, "startBeat": 303}
+    ]},
+    {"index": 38, "name": null, "startBeat": 304, "chords": [
+      {"degree": "IIm7", "beats": 2, "startBeat": 304},
+      {"degree": "V", "beats": 2, "startBeat": 306},
+      {"degree": "I", "beats": 1, "startBeat": 308},
+      {"degree": "VII", "beats": 0.5, "startBeat": 309},
+      {"degree": "bVII", "beats": 0.5, "startBeat": 309.5},
+      {"degree": "VI", "beats": 2, "startBeat": 310}
+    ]},
+    {"index": 39, "name": null, "startBeat": 312, "chords": [
+      {"degree": "IIm7", "beats": 2, "startBeat": 312},
+      {"degree": "V", "beats": 2, "startBeat": 314},
+      {"degree": "I", "beats": 1, "startBeat": 316},
+      {"degree": "VII", "beats": 0.5, "startBeat": 317},
+      {"degree": "bVII", "beats": 0.5, "startBeat": 317.5},
+      {"degree": "VI", "beats": 2, "startBeat": 318}
+    ]},
+    {"index": 40, "name": null, "startBeat": 320, "chords": [
+      {"degree": "IIm7", "beats": 2, "startBeat": 320},
+      {"degree": "V", "beats": 2, "startBeat": 322}
+    ]}
+  ]
+}

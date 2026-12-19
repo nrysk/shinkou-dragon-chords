@@ -1,0 +1,200 @@
+:root {
+  --ink: #1d2b2a;
+  --muted: #64736f;
+  --line: #d9e2df;
+  --tint: #eef7f3;
+  --block: #f3f5f4;
+  --accent: #0b7a5c;
+  --lit: #19b889;
+  --gold: #b8975a;
+  --ivory: #f3e9d6;
+  --text-font: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", sans-serif;
+  /* 度数の I が縦棒に見えないよう、コードはセリフのある書体にする */
+  --chord-font: "Zilla Slab", "Zen Maru Gothic", serif;
+  --gutter: clamp(16px, 4vw, 40px);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--text-font);
+  font-weight: 500;
+}
+
+button, select { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--lit); outline-offset: 2px; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.page-header, .score { width: 100%; max-width: 1360px; margin-inline: auto; padding-inline: var(--gutter); }
+
+/* ヘッダー */
+.page-header { padding-block: clamp(28px, 5vw, 56px) 20px; }
+.page-header h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 4.2vw, 2.75rem);
+  font-weight: 900;
+  line-height: 1.3;
+  word-break: auto-phrase;
+  text-wrap: balance;
+}
+.page-header p { margin: 8px 0 0; color: var(--muted); }
+.page-header a { color: var(--accent); text-underline-offset: 3px; }
+
+/* アクションバー */
+.action-bar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+  padding: 10px max(var(--gutter), calc((100% - 1360px) / 2 + var(--gutter)));
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+.play {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 20px 0 14px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+}
+.play:hover { background: #096850; }
+.play:disabled { opacity: .5; cursor: default; }
+.play svg { width: 22px; height: 22px; fill: currentColor; }
+.play:not(.is-playing) .icon-stop, .play.is-playing .icon-play { display: none; }
+
+.segmented { display: flex; margin: 0; padding: 3px; border: 1px solid var(--line); border-radius: 22px; }
+.segmented label { position: relative; cursor: pointer; }
+.segmented input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.segmented span { display: grid; place-items: center; height: 36px; padding: 0 16px; border-radius: 18px; }
+.segmented input:checked + span { background: var(--ink); color: #fff; font-weight: 700; }
+.segmented input:focus-visible + span { outline: 3px solid var(--lit); outline-offset: 2px; }
+
+.key, .instrument { display: flex; align-items: center; gap: 6px; }
+.key label, .instrument label { margin-right: 4px; color: var(--muted); }
+.key button, .action-bar select { height: 44px; border: 1px solid var(--line); background: #fff; }
+.key button { width: 44px; border-radius: 50%; }
+.key button:hover { background: var(--tint); }
+.action-bar select { width: 8em; padding: 0 10px; border-radius: 12px; }
+.instrument select { width: 8.8em; }
+
+/* 譜面 */
+.score {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-content: start;
+  gap: 18px 0;
+  padding-block: 24px 48px;
+}
+.bar { min-width: 0; }
+.bar-head { display: flex; align-items: baseline; gap: 8px; height: 26px; padding-left: 8px; white-space: nowrap; }
+.bar-number { color: var(--muted); font: 500 .8rem var(--chord-font); font-variant-numeric: lining-nums; }
+.bar-head h2 { margin: 0; color: var(--accent); font-size: .875rem; font-weight: 700; }
+.bar-body { display: grid; height: 68px; padding: 4px; border-left: 2px solid var(--ink); border-bottom: 1px solid var(--line); background: var(--block); }
+
+.cell {
+  min-width: 0;
+  padding: 0 5px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  text-align: left;
+}
+.cell:hover { background: #fff; }
+.cell.is-cursor { box-shadow: inset 0 0 0 2px var(--accent); }
+.cell.is-sounding { background: var(--accent); color: #fff; }
+.cell.is-tied:not(.is-sounding) { color: var(--muted); }
+.cell.is-tied .chord { opacity: .75; }
+
+.chord { font-family: var(--chord-font); font-size: 1.5rem; font-variant-numeric: lining-nums; white-space: nowrap; line-height: 1; }
+.chord b { font-weight: 600; }
+.accidental { margin-inline: -.14em; font-size: .78em; }
+.quality { font-size: .68em; font-weight: 500; }
+.bass { font-size: .78em; font-weight: 500; }
+
+.error { grid-column: 1 / -1; }
+
+/* フッター */
+.player {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(170px, 1fr) minmax(0, 4fr);
+  align-items: center;
+  gap: 20px;
+  padding: 12px max(var(--gutter), calc((100% - 1360px) / 2 + var(--gutter)));
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+  background: linear-gradient(#262422, #0f0e0d 45%, #080807);
+  border-top: 2px solid var(--gold);
+  box-shadow: 0 -2px 12px rgb(0 0 0 / .16);
+  color: var(--ivory);
+}
+.now .chord { font-size: 2.5rem; }
+
+.keyboard {
+  --white: calc(100% / var(--whites));
+  position: relative;
+  height: 104px;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.piano-key { position: absolute; top: 0; padding: 0; border: 1px solid #8d877c; touch-action: none; }
+.piano-key.white {
+  left: calc(var(--position) * var(--white));
+  width: var(--white);
+  height: 100%;
+  border-radius: 0 0 5px 5px;
+  background: linear-gradient(#e9e4da, #fffdf8 18%);
+}
+.piano-key.black {
+  z-index: 1;
+  left: calc((var(--position) - .31) * var(--white));
+  width: calc(var(--white) * .62);
+  height: 62%;
+  border-color: #000;
+  border-radius: 0 0 4px 4px;
+  background: linear-gradient(#0b0b0a, #35322e 88%, #171614 90%);
+}
+.piano-key.is-lit { background: var(--lit); border-color: var(--accent); box-shadow: 0 0 12px var(--lit); }
+.piano-key:focus-visible { z-index: 2; }
+
+@media (max-width: 1260px) {
+  .score { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .score { grid-template-columns: minmax(0, 1fr); }
+  .action-bar { gap: 8px; }
+  .key label, .instrument label { display: none; }
+  .key { gap: 4px; }
+  .key select { width: 116px; padding: 0 4px 0 8px; }
+  .instrument { flex: 1 1 120px; }
+  .instrument select { width: 100%; }
+  .player { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .now .chord { font-size: 1.75rem; }
+  .keyboard { height: 88px; }
+}
